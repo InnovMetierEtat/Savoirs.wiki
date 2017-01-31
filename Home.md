@@ -1,6 +1,5 @@
-#Symbiose entre Savoir-Faire et Innovation
-
-Ce GT (groupe de Travail) a pour objectif de réfléchir aux* interactions symbiotiques entre savoir-faire et innovations*. 
+# Club Savoir-Faire, Expertise et Innovation
+Ce club a pour objectif de réfléchir aux* interactions symbiotiques entre savoir-faire et innovations*. 
 
 Nous tentons d'éclairer ces notions ainsi que d'en tirer des enseignements qui peuvent nous servir dans nos pratiques respectives. Les fruits de ces échanges sont documentés dans ce PAD dont l'adresse web est{https://annuel.framapad.org/p/SFI}
 
