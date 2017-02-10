@@ -38,7 +38,7 @@ issue ( DU RÈGLEMENT (CE) No 772/2004 DE LA COMMISSION EUROPEENNE ) du 27 avril
 •identifié, c'est-à-dire décrit d'une façon suffisamment complète pour permettre de vérifier qu'il remplit les conditions de secret et de substantialité
 
 #####Définition non-juridique
-Le savoir-faire des agents publics résulte de **_l'accumulation visible d’expérience liée à l’exercice d’un métier _**particulier et qui leur sera utile dans l’exercice de leurs missions. Une tentative de définition serait donc: « Un ensemble d’informations techniques et de compétences acquises par l’experience, dans une pratique professionnelle »
+Le savoir-faire des agents publics résulte de **l'accumulation visible d’expérience liée à l’exercice d’un métier **particulier et qui leur sera utile dans l’exercice de leurs missions. Une tentative de définition serait donc: « Un ensemble d’informations techniques et de compétences acquises par l’experience, dans une pratique professionnelle »
 
 ####Expertise
 ####Compétences
