@@ -28,6 +28,18 @@ Référentiel de progression, validation et valorisation des Savoirs:
 
 ###>>>Définitions
 ####Savoir-faire
+
+#####Définition juridique 
+issue ( DU RÈGLEMENT (CE) No 772/2004 DE LA COMMISSION EUROPEENNE ) du 27 avril 2004 concernant l'application de l'article 81, paragraphe 3, du traité à des catégories d'accords de transfert de technologie
+
+«savoir-faire», un ensemble d'informations pratiques non brevetées, résultant de l'expérience et testées, qui est:
+• secret, c'est-à-dire qu'il n'est pas généralement connu ou facilement accessible;
+• substantiel, c'est-à-dire important et utile pour la production des produits contractuels
+•identifié, c'est-à-dire décrit d'une façon suffisamment complète pour permettre de vérifier qu'il remplit les conditions de secret et de substantialité
+
+#####Définition non-juridique
+Le savoir-faire des agents publics résulte de **_l'accumulation visible d’expérience liée à l’exercice d’un métier _**particulier et qui leur sera utile dans l’exercice de leurs missions. Une tentative de définition serait donc: « Un ensemble d’informations techniques et de compétences acquises par l’experience, dans une pratique professionnelle »
+
 ####Expertise
 ####Compétences
 ####Apports
