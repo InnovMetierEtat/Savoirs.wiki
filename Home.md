@@ -18,15 +18,15 @@ Nous tentons d'éclairer ces notions ainsi que d'en tirer des enseignements qui 
 
 ##3. Chantiers
 
-###>>Passeport
+###a >Passeport
 Passport qui permet de circuler dans des lieux différents en *montrant patte blanche* sur la base des acquis validés.
 
-###>>Référentiel
+###b >>Référentiel
 Référentiel de progression, validation et valorisation des Savoirs:
 * Version Initiale APIE / Polytechnique / Inria / MCC https://github.com/InnovMetierEtat/Savoirs/raw/master/Parcours5.xlsx
 * Version 2 mise en place au Fablab de l'X https://github.com/InnovMetierEtat/Savoirs/raw/master/AcquisEnTiersLieux_V2.xlsx
 
-###>>>Définitions
+###c >>>Définitions
 ####Savoir-faire
 
 #####Définition juridique 
