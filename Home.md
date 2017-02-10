@@ -13,7 +13,7 @@ Nous tentons d'éclairer ces notions ainsi que d'en tirer des enseignements qui 
 * PING à Nantes
 
 ##2. Expéditions
-* Expédition 1 / décembre 2016 chez les compagnions à Pantin
+* Expédition 1 / décembre 2016 chez les compagnons à Pantin
 * Expédition 2 / mars 2017 au Fablab de GRDF
 
 ##3. Chantiers
