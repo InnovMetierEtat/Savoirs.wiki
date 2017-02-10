@@ -45,3 +45,9 @@ Le savoir-faire des agents publics résulte de **l'accumulation visible d’exp�
 ####Apports
 ####Besoins
 ####Innovation
+Sur le plan individuel, l'innovation est le fait de rompre avec ses habitudes, de faire quelque chose pour la première fois ou d'être le premier à le faire créativement. Elle se rapproche en cela de la créativité. 
+
+Sur le plan collectif, une innovation est une nouveauté sociale, un nouveau produit, un nouveau système, un nouveau service ou un nouveau bien qui a pu être implémenté. Le champ d'appréciation de la nouveauté peut se faire au niveau
+* des acteurs économiques (consommateur ou entreprise par exemples)
+* des audiences et marchés pertinents (marché géographique ou marché du produit). 
+* des bénéfices en terme de mutualisation d'infrastructures et de solutions (notamment technologiques)
