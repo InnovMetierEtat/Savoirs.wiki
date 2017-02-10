@@ -4,13 +4,13 @@ Ce club a pour objectif de réfléchir aux* apports mutuels entre savoir-faire e
 Nous tentons d'éclairer ces notions ainsi que d'en tirer des enseignements qui peuvent nous servir dans nos pratiques respectives. 
 
 ##1. Membres
-*APIE
-*Fablab X
-*Compagnons
-*CGET
-*Fablab GrdF
-*Conseil Général de l'Essonne
-*PING à Nantes
+* APIE
+* Fablab X
+* Compagnons
+* CGET
+* Fablab GrdF
+* Conseil Général de l'Essonne
+* PING à Nantes
 
 ##2. Expéditions
 * Expédition 1 / décembre 2016 chez les compagnions à Pantin
