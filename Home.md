@@ -1,4 +1,4 @@
-# Club Savoir-Faire, Expertise et Innovation Ouverte
+# Club Savoir-Faire et Innovation
 Ce club a pour objectif de réfléchir aux *apports mutuels entre savoir-faire et innovation* . 
 
 Nous tentons d'éclairer ces notions ainsi que d'en tirer des enseignements qui peuvent nous servir dans nos pratiques respectives. 
